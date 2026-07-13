@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cjrphtitkpqx1"]
+
+[ext_resource type="Texture2D" uid="uid://cl74xixpq10w0" path="res://assets/Keyboard & Mouse/Light/E_Key_Light.png" id="1_mxacu"]
+
+[node name="InteractTooltip" type="Node2D" unique_id=635647768]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1838822795]
+position = Vector2(0, -13)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_mxacu")

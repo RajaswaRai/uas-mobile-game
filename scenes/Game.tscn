@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://cf78rdk0wbdy1"]
+
+[ext_resource type="Script" uid="uid://brf6gc3vhmn8w" path="res://scripts/game.gd" id="1_ibkli"]
+[ext_resource type="PackedScene" uid="uid://b7qasdpassceb" path="res://scenes/Akatuy.tscn" id="2_cpr0p"]
+[ext_resource type="PackedScene" uid="uid://dmf1eny0g3huo" path="res://scenes/quest_ui.tscn" id="2_g4kob"]
+[ext_resource type="PackedScene" uid="uid://cxkmlgyupt0v0" path="res://scenes/Player.tscn" id="3_78awf"]
+[ext_resource type="PackedScene" uid="uid://ujfhyvuishly" path="res://scenes/NPCBase.tscn" id="4_78awf"]
+[ext_resource type="Script" uid="uid://dv68gfkaf2idj" path="res://scripts/npc_stats.gd" id="5_aug50"]
+[ext_resource type="Texture2D" uid="uid://bl53gpvg5mh1y" path="res://assets/sprites/slime_green.png" id="6_kiw3p"]
+[ext_resource type="PackedScene" uid="uid://brtpa2y2x3qoa" path="res://scenes/KnightNPC.tscn" id="7_kiw3p"]
+[ext_resource type="PackedScene" uid="uid://dcwrbbw3ocwve" path="res://scenes/map.tscn" id="10_3xj3m"]
+[ext_resource type="PackedScene" path="res://scenes/objective_list.tscn" id="10_qy1jj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_400sg"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g4kob"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qy1jj"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xj3m"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mcffj"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(0, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2rd6h"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(24, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ua8r"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(48, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7sob"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(72, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y5y3l"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(0, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vjgi4"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(24, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kyk2p"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(48, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_45i86"]
+atlas = ExtResource("6_kiw3p")
+region = Rect2(72, 48, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s0nni"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_400sg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g4kob")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qy1jj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3xj3m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mcffj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2rd6h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ua8r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r7sob")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y5y3l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vjgi4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kyk2p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_45i86")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[sub_resource type="Resource" id="Resource_78awf"]
+script = ExtResource("5_aug50")
+npc_name = "Bob"
+sprite_frames = SubResource("SpriteFrames_s0nni")
+dialogues = Array[String](["res://Dialogues/test1.json"])
+metadata/_custom_type_script = "uid://dv68gfkaf2idj"
+
+[node name="Game" type="Node2D" unique_id=1549151807]
+script = ExtResource("1_ibkli")
+
+[node name="Akatuy" parent="." unique_id=1375761534 instance=ExtResource("2_cpr0p")]
+visible = false
+
+[node name="Player" parent="." unique_id=469485541 instance=ExtResource("3_78awf")]
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1340180356]
+zoom = Vector2(4, 4)
+
+[node name="NPCBase" parent="." unique_id=131796727 instance=ExtResource("4_78awf")]
+position = Vector2(-29, -66)
+npc_data = SubResource("Resource_78awf")
+
+[node name="KnightNPC" parent="." unique_id=1456089437 instance=ExtResource("7_kiw3p")]
+position = Vector2(33, -68)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=239222702]
+
+[node name="QuestUI" parent="CanvasLayer" unique_id=1497560976 instance=ExtResource("2_g4kob")]
+visible = false
+
+[node name="ObjectiveList" parent="CanvasLayer" unique_id=1151307855 instance=ExtResource("10_qy1jj")]
+
+[node name="Map" parent="." unique_id=1016053367 instance=ExtResource("10_3xj3m")]

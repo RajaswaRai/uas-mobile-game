@@ -1,0 +1,92 @@
+[
+  {
+	"id": "quest_001",
+	"title": "Cari Buku Algoritma",
+	"description": "Perpustakaan sekolah kehilangan 5 buku algoritma yang tercecer di kelas. Kumpulkan dan kembalikan ke Pak Guru.",
+	"objective_type": "collect",
+	"target_id": "algorithm_book",
+	"required_amount": 5,
+	"reward": { "gold": 50, "exp": 20 }
+  },
+  {
+	"id": "quest_002",
+	"title": "Perbaiki Bug di Lab Komputer",
+	"description": "Ada 3 komputer di lab yang error karena bug aneh. Cari dan perbaiki bug-nya satu per satu.",
+	"objective_type": "debug",
+	"target_id": "lab_computer",
+	"required_amount": 3,
+	"reward": { "gold": 80, "exp": 35 }
+  },
+  {
+	"id": "quest_003",
+	"title": "Antar Modul Belajar",
+	"description": "Bu Guru butuh modul belajar Python diantar ke ruang guru sebelum kelas dimulai.",
+	"objective_type": "deliver",
+	"target_id": "python_module",
+	"required_amount": 1,
+	"reward": { "gold": 30, "exp": 10 }
+  },
+  {
+	"id": "quest_004",
+	"title": "Kumpulkan Kabel Charger",
+	"description": "Ruang kelas coding butuh 4 kabel charger laptop cadangan untuk sesi praktik hari ini.",
+	"objective_type": "collect",
+	"target_id": "laptop_charger",
+	"required_amount": 4,
+	"reward": { "gold": 40, "exp": 15 }
+  },
+  {
+	"id": "quest_005",
+	"title": "Kerjakan Tugas HTML Dasar",
+	"description": "Selesaikan 3 latihan membuat halaman HTML sederhana untuk naik ke kelas CSS.",
+	"objective_type": "complete_task",
+	"target_id": "html_exercise",
+	"required_amount": 3,
+	"reward": { "gold": 60, "exp": 25 }
+  },
+  {
+	"id": "quest_006",
+	"title": "Cari Guru yang Hilang",
+	"description": "Pak Rian, guru JavaScript, belum muncul sejak istirahat. Tanyakan ke NPC lain di sekitar sekolah untuk mencari keberadaannya.",
+	"objective_type": "talk",
+	"target_id": "npc_pak_rian",
+	"required_amount": 1,
+	"reward": { "gold": 25, "exp": 10 }
+  },
+  {
+	"id": "quest_007",
+	"title": "Kumpulkan Sticky Note Error",
+	"description": "Siswa lain menempelkan pesan error yang belum terpecahkan di dinding kelas. Kumpulkan 6 sticky note itu untuk dibahas bersama.",
+	"objective_type": "collect",
+	"target_id": "error_note",
+	"required_amount": 6,
+	"reward": { "gold": 45, "exp": 20 }
+  },
+  {
+	"id": "quest_008",
+	"title": "Submit Tugas Kelompok",
+	"description": "Bantu kelompokmu menyelesaikan dan mengumpulkan project mini game sederhana sebelum deadline.",
+	"objective_type": "complete_task",
+	"target_id": "group_project",
+	"required_amount": 1,
+	"reward": { "gold": 100, "exp": 50 }
+  },
+  {
+	"id": "quest_009",
+	"title": "Ambil Kunci Ruang Server",
+	"description": "Ruang server terkunci dan kuncinya dipegang penjaga sekolah. Bicara dengannya untuk meminta akses.",
+	"objective_type": "talk",
+	"target_id": "npc_penjaga_sekolah",
+	"required_amount": 1,
+	"reward": { "gold": 20, "exp": 10 }
+  },
+  {
+	"id": "quest_010",
+	"title": "Final Project: Presentasi Aplikasi",
+	"description": "Quest terakhir sebelum lulus kelas dasar: selesaikan dan presentasikan aplikasi hasil belajar selama satu semester.",
+	"objective_type": "complete_task",
+	"target_id": "final_project",
+	"required_amount": 1,
+	"reward": { "gold": 200, "exp": 100 }
+  }
+]

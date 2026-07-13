@@ -1,0 +1,17 @@
+[
+	{
+		"name": "10",
+		"text": "Halo petualang! Selamat datang di tokoku. Ada yang bisa kubantu?",
+		"animation": "default"
+	},
+	{
+		"name": "Ubay",
+		"text": "Hari ini cuaca sangat bagus ya untuk berburu monster.",
+		"animation": "default"
+	},
+	{
+		"name": "Ubay",
+		"text": "Hati-hati di jalan, kabarnya monster di hutan sebelah timur sedang mengamuk!",
+		"animation": "default"
+	}
+]

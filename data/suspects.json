@@ -1,0 +1,200 @@
+[
+  {
+	"id": "rina",
+	"name": "Rina",
+	"description": "Rekan kerja Pak Budi, terakhir terlihat dekat tkp sore itu.",
+	"unlocks_on_confession": [
+	  "selfie_photo",
+      "witness_statement_rina"
+	],
+	"rounds": [
+	  {
+		"statements": [
+		  {
+			"id": 1,
+			"text": "Saya kenal Pak Budi sejak masuk kerja tiga tahun lalu, kami cukup akrab.",
+			"contradicts": null
+		  },
+		  {
+			"id": 2,
+			"text": "Saya tidak pernah masuk ke ruangan Pak Budi hari itu.",
+			"contradicts": "access_card",
+			"reveal_text": "Tapi log kartu akses menunjukkan Anda masuk ke ruangannya pukul 17.05!"
+		  }
+		]
+	  },
+	  {
+		"statements": [
+		  {
+			"id": 3,
+			"text": "Hari itu saya memang ada di kantor, tapi sepanjang sore cuma di meja saya sendiri.",
+			"contradicts": null
+		  },
+		  {
+			"id": 4,
+			"text": "Saya cuma lewat sebentar kok di ruangannya, tidak ngobrol lama.",
+			"contradicts": "coffee_cups",
+			"reveal_text": "Kalau begitu, kenapa ada dua cangkir kopi di mejanya? Itu tandanya Anda duduk cukup lama di sana."
+		  }
+		]
+	  },
+	  {
+		"statements": [
+		  {
+			"id": 5,
+			"text": "Saya nggak pernah janjian ketemu sama Pak Budi sore itu.",
+			"contradicts": "note_message",
+			"reveal_text": "Pesan terakhir di HP-nya bilang \"Ketemu jam 5 di ruangan saya ya\" — dikirim ke Anda. Itu bukan kebetulan."
+		  },
+		  {
+			"id": 6,
+			"text": "Saya nggak punya masalah pribadi apa pun dengan Pak Budi.",
+			"contradicts": null
+		  }
+		]
+	  },
+	  {
+		"statements": [
+		  {
+			"id": 7,
+			"text": "Saya langsung pulang lewat lobby jam 5 sore itu juga.",
+			"contradicts": "cctv_lobby",
+			"reveal_text": "CCTV lobi menunjukkan Anda baru lewat pukul 17.20 — lebih telat 20 menit dari yang Anda bilang!"
+		  }
+		]
+	  },
+	  {
+		"statements": [
+		  {
+			"id": 8,
+			"text": "Waktu saya ngobrol sama Pak Budi di ruangannya sekitar jam 17.05 sampai 17.20, dia masih segar bugar, nggak ada yang aneh sama sekali.",
+			"contradicts": "autopsy_report",
+			"reveal_text": "Itu yang janggal, Rina. Laporan otopsi awal memperkirakan Pak Budi sudah tewas antara pukul 16.55 dan 17.00 — sebelum jam 17.05 saat Anda bilang baru masuk menemuinya. Kalau begitu, orang yang Anda ajak ngobrol \"segar bugar\" sore itu... bukan Pak Budi yang sebenarnya."
+		  }
+		]
+	  }
+	],
+	"confession": {
+	  "text": "Baik... baik! Saya memang menemui \"Pak Budi\" sore itu. Dia yang minta ketemu lewat pesan. Tapi ada satu hal yang belum saya ceritakan... Saya bahkan sempat foto selfie bareng dia — malu rasanya ngaku, tapi waktu itu saya pikir buat kenang-kenangan. Sekarang saya pikir-pikir lagi, ada yang aneh dari dia sore itu... dasinya, gerak-geriknya. Rasanya kok bukan Pak Budi yang biasa saya kenal."
+	}
+  },
+  {
+	"id": "toni",
+	"name": "Toni",
+	"description": "Staf IT kantor, kebetulan masih di lantai yang sama sore itu.",
+	"rounds": [
+	  {
+		"statements": [
+		  {
+			"id": 101,
+			"text": "Saya nggak kenal dekat Pak Budi, paling cuma pernah benerin komputernya sekali dua kali.",
+			"contradicts": null,
+			"press_text": "Tapi kemarin sempat lihat ada email dari HRD soal restrukturisasi saham, kurang paham detailnya sih, tapi ada nama Pak Rudi juga di situ.",
+			"press_unlocks_evidence": "motive_document"
+		  },
+		  {
+			"id": 102,
+			"text": "Sore itu saya di ruang server, jauh dari ruangan Pak Budi.",
+			"contradicts": null,
+			"press_text": "Btw, dari ruang server aku sempat lihat log parkir basement yang agak aneh sore itu. Mau aku cariin?",
+			"press_unlocks_evidence": "parking_log"
+		  },
+		  {
+			"id": 103,
+			"text": "Saya nggak lihat atau dengar apa pun yang aneh hari itu.",
+			"contradicts": null,
+			"press_text": "Eh, tunggu... sekarang saya inget, trofi \"Karyawan Terbaik\" yang biasa dipajang di rak ruangan Pak Budi itu sempat nggak ada di tempatnya, terus muncul lagi di gudang penyimpanan. Waktu itu saya kira cuma lagi dibersihin.",
+			"press_unlocks_evidence": "murder_weapon"
+		  }
+		]
+	  }
+	]
+  },
+  {
+	"id": "rudi",
+	"name": "Rudi",
+	"description": "Saudara kembar Pak Budi, jarang terlihat di kantor belakangan ini.",
+	"final_culprit": true,
+	"rounds": [
+	  {
+		"statements": [
+		  {
+			"id": 201,
+			"text": "Saya jarang ke kantor Budi belakangan ini, sibuk urusan sendiri.",
+			"contradicts": null,
+			"press_text": "Kami memang lebih sering ketemu pas acara keluarga, bukan di kantor."
+		  },
+		  {
+			"id": 202,
+			"text": "Saya sama sekali tidak masuk atau menemui siapa pun di ruangan Budi hari itu.",
+			"contradicts": "selfie_photo",
+			"reveal_text": "Lalu bagaimana dengan foto ini? Rina berfoto selfie bersama seseorang di dalam ruangan Budi, pukul 17.09 sore itu. Jelas ada yang menemuinya di sana — dan pria di foto ini bukan sekadar 'kebetulan lewat'."
+		  }
+		]
+	  },
+	  {
+		"statements": [
+		  {
+			"id": 203,
+			"text": "Itu... itu pasti Budi di foto itu. Kami kembar, wajah kami identik. Kau pasti salah orang.",
+			"contradicts": "witness_statement_rina",
+			"reveal_text": "Perhatikan dasi pria di foto: kuning menyala. Rina bersaksi Pak Budi selalu memakai dasi merah ke kantor — tidak pernah kuning. Dan dasi kuning justru ciri khas ANDA, Pak Rudi. Orang di foto bersama Rina bukan Budi — apalagi laporan otopsi sudah membuktikan Budi tewas SEBELUM Rina datang. Itu Anda, menyamar sebagai saudara kembar Anda sendiri, sengaja tetap menerima kedatangan Rina sesuai janji temu supaya semua orang mengira Budi masih hidup sore itu."
+		  }
+		]
+	  },
+	  {
+		"statements": [
+		  {
+			"id": 205,
+			"text": "Sore itu saya di luar kota. Mobil saya bahkan tidak pernah masuk parkiran kantor.",
+			"contradicts": "parking_log",
+			"reveal_text": "Log parkir basement mencatat plat mobil Anda masuk pukul 16.48 dan baru keluar pukul 18.05 — Anda ada di kantor sepanjang sore itu, bukan di luar kota. Bahkan Anda sudah tiba sebelum Rina datang."
+		  }
+		]
+	  },
+	  {
+		"statements": [
+		  {
+			"id": 204,
+			"text": "Kalaupun benar saya di sana, saya tidak punya alasan apa pun untuk mencelakai Budi.",
+			"contradicts": "motive_document",
+			"reveal_text": "Dokumen restrukturisasi saham ini menunjukkan Budi berencana menjual seluruh saham keluarga ke investor luar minggu depan — memutus hak Anda di perusahaan yang selama ini kalian kelola bersama. Itu motif yang lebih dari cukup."
+		  }
+		]
+	  },
+	  {
+		"statements": [
+		  {
+			"id": 207,
+			"text": "Saya memang sempat ke ruangannya sore itu, tapi saya nggak pernah bertengkar apalagi menyentuh Budi sama sekali. Entah apa yang terjadi di sana setelah saya pergi.",
+			"contradicts": "blood_stain",
+			"reveal_text": "Noda darah di dekat rak itu masih relatif segar sore itu — bertepatan dengan waktu kedatangan Anda, bukan sesudahnya. Kalau Anda memang \"nggak menyentuh\" Budi sama sekali, dari mana asal noda darah yang posisinya justru pas di sudut yang sama dengan rak tempat trofi itu biasa dipajang?"
+		  }
+		]
+	  },
+	  {
+		"statements": [
+		  {
+			"id": 206,
+			"text": "Cangkir-cangkir kopi itu? Itu jelas ulah Rina sendiri — dia pasti sengaja menata dua cangkir di meja biar kelihatan seperti dia ngobrol lama sama Budi sore itu. Licik sekali perempuan itu.",
+			"contradicts": "coffee_cups",
+			"reveal_text": "Menarik sekali — Anda tahu PERSIS bagaimana dan untuk apa dua cangkir itu ditata, padahal sejak awal Anda bersikeras tidak pernah masuk ke ruangan itu sama sekali. Hanya orang yang benar-benar menata panggung itu sendiri yang bisa menjelaskan maksudnya sedetail ini, Pak Rudi. Anda baru saja mengaku sendiri tanpa sadar."
+		  }
+		]
+	  },
+	  {
+		"statements": [
+		  {
+			"id": 208,
+			"text": "Saya nggak tahu-menahu soal di mana persisnya jasad Budi ditemukan. Itu urusan tim forensik, bukan urusan saya.",
+			"contradicts": "body_location",
+			"reveal_text": "Justru itu masalahnya — jasad Pak Budi ditemukan tersembunyi di sudut ruangan, di balik tumpukan uang tunai perusahaan, BUKAN di dekat rak tempat ia sebenarnya diserang. Seseorang memindahkan dan menyembunyikannya sebelum pukul 17.05 — sebelum Rina datang. Itu sebabnya Rina duduk mengobrol dengan \"Budi\" tanpa pernah curiga ada jasad di ruangan itu: karena Anda sudah menyembunyikannya lebih dulu, jauh dari pandangannya. Hanya pelaku yang tahu jasad itu sudah dipindah dan disembunyikan di mana."
+		  }
+		]
+	  }
+	],
+	"confession": {
+	  "text": "Baik... SAYA yang melakukannya! Budi mau menjual semua sahamnya dan itu akan menghancurkan saya. Sore itu saya datang, kami bertengkar di dekat rak itu, dan saya... saya menghantamnya dengan trofi itu. Saya panik, saya seret jasadnya ke sudut ruangan dan saya tumpuk kardus uang tunai perusahaan di depannya biar tidak kelihatan. Lalu saya sadar — wajah kami sama. Saya pakai jasnya, saya balas pesan Rina dari HP-nya, saya temui dia sebentar sambil pura-pura jadi Budi, dan sengaja saya biarkan cangkir kopinya supaya semua telunjuk mengarah ke Rina. Saya kira rencananya sempurna... saya cuma lupa satu hal — Rina memotret saya."
+	}
+  }
+]

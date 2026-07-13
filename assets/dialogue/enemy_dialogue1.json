@@ -1,0 +1,5 @@
+[
+	{"name": "Enemy", "text": "Welcome", "animation": "default"},
+	{"name": "Enemy", "text": "Please don't touch me", "animation": "default"},
+	{"name": "Enemy", "text": "You might get hurt", "animation": "default"},
+]

@@ -1,0 +1,82 @@
+[
+  {
+	"id": "access_card",
+	"name": "Kartu Akses",
+	"description": "Kartu akses karyawan yang tergeletak di dekat pintu ruangan Pak Budi.",
+	"log": "Cuma kartu akses biasa. Tidak ada catatan aktivitas yang terlihat — mungkin perlu ditarik datanya dari sistem keamanan kantor.",
+	"full_log": "LOG AKSES PINTU — RUANG MANAGER\nLantai 3, sore hari kejadian\n\n16:40  ID#0231  BUDI S.       MASUK\n17:05  ID#0117  RINA A.       MASUK\n17:18  ID#0117  RINA A.       KELUAR\n18:15  ID#0099  SATPAM        PATROLI",
+	"day1": true
+  },
+  {
+	"id": "coffee_cups",
+	"name": "Dua Cangkir Kopi",
+	"description": "Dua cangkir kopi tergeletak berdampingan di meja kerja Pak Budi.",
+	"log": "CATATAN PEMERIKSAAN TKP\n\nCangkir 1: kopi hitam, sudah dingin, posisi di dekat laptop korban.\nCangkir 2: kopi susu, masih sedikit hangat saat diperiksa, ada bekas lipstik merah muda di bibir cangkir.\n\nTidak ditemukan cangkir lain di ruangan ini.",
+	"day1": true
+  },
+  {
+	"id": "cctv_lobby",
+	"name": "Laporan CCTV Lobby",
+	"description": "Cuplikan rekaman CCTV area lobi kantor pada sore hari kejadian.",
+	"log": "LOG CCTV — KAMERA LOBI UTAMA\n\n16:52  Seorang pria berjas lewat menuju lift (wajah tidak terekam jelas)\n17:12  Kurir paket lewat menuju resepsionis\n17:20  Rina A. lewat menuju pintu keluar\n17:45  Petugas kebersihan lewat",
+	"day1": true
+  },
+  {
+	"id": "note_message",
+	"name": "Pesan Terakhir di HP Korban",
+	"description": "Beberapa pesan singkat di HP Pak Budi yang belum sempat terhapus.",
+	"log": "PESAN TERKIRIM — HP PAK BUDI\n\nKepada: Rina A.\n16:32 — \"Nanti sore ada waktu sebentar?\"\n\nKepada: Rina A.\n16:50 — \"Ketemu jam 5 di ruangan saya ya, ada yang mau saya omongin.\"\n\n(Belum ada balasan yang tercatat)",
+	"day1": true
+  },
+  {
+	"id": "autopsy_report",
+	"name": "Laporan Otopsi Awal",
+	"description": "Laporan sementara tim forensik: identitas korban, penyebab kematian, dan perkiraan waktu kematian.",
+	"log": "LAPORAN OTOPSI SEMENTARA\n\nNama korban: Budi S.\nPenyebab kematian: Trauma benda tumpul di bagian kepala.\nPerkiraan waktu kematian: antara pukul 16.55 dan 17.00, sore hari kejadian.\n\n(Detail lengkap menyusul setelah pemeriksaan forensik selesai.)",
+	"starting_evidence": true
+  },
+  {
+	"id": "body_location",
+	"name": "Tanda Posisi Penemuan Jasad",
+	"description": "Tanda kapur forensik di sudut ruangan, sisa penanda posisi jasad Pak Budi sebelum diangkat untuk otopsi.",
+	"log": "Tim forensik sudah mengangkat jasad Pak Budi untuk otopsi, tapi tanda kapur mereka masih menandai persis posisi penemuannya: di sudut ruangan, tersembunyi di balik tumpukan kardus berisi uang tunai perusahaan yang belum sempat disetor ke bank. Posisi itu tidak terlihat langsung dari sofa tamu maupun dari arah pintu masuk ruangan.",
+	"day1": true
+  },
+  {
+	"id": "blood_stain",
+	"name": "Noda Darah Tersamar",
+	"description": "Noda kecoklatan mencurigakan di sudut lain ruangan, dekat rak pajangan, seperti sudah coba dibersihkan buru-buru.",
+	"log": "Noda darah ini sudah dilap terburu-buru, tapi masih menyisakan bercak samar tepat di bawah rak pajangan — sudut ruangan yang BERBEDA dari tempat jasad Pak Budi ditemukan tersembunyi di balik tumpukan uang. Pola cipratannya konsisten dengan benturan benda keras di dekat rak itu. Artinya: Pak Budi diserang di dekat rak, lalu jasadnya dipindahkan dan disembunyikan di sudut lain.",
+	"day1": true
+  },
+  {
+	"id": "murder_weapon",
+	"name": "Trofi Penghargaan Retak",
+	"description": "Trofi \"Karyawan Terbaik\" yang biasanya dipajang di rak ruangan Pak Budi.",
+	"log": "Ditemukan tersimpan di lemari gudang, sudah dilap bersih — tapi ada retakan halus di bagian alasnya, seperti pernah terbentur cukup keras ke sesuatu yang padat."
+  },
+  {
+	"id": "motive_document",
+	"name": "Dokumen Restrukturisasi Saham",
+	"description": "Salinan email internal HRD soal rencana kepemilikan saham perusahaan.",
+	"log": "EMAIL INTERNAL — HRD\nPerihal: Restrukturisasi Kepemilikan Saham\n\nPak Budi berencana menjual seluruh saham keluarganya ke investor luar minggu depan — termasuk bagian yang selama ini dikelola bersama saudaranya, Pak Rudi."
+  },
+  {
+	"id": "parking_log",
+	"name": "Log Parkir Basement",
+	"description": "Catatan keluar-masuk kendaraan di parkiran basement kantor sore hari kejadian.",
+	"log": "LOG PARKIR BASEMENT\n\n16:48  Plat B 1234 XYZ   MASUK\n18:05  Plat B 1234 XYZ   KELUAR\n\n(Plat terdaftar atas nama Rudi S.)"
+  },
+  {
+	"id": "witness_statement_rina",
+	"name": "Kesaksian Rina soal Dasi",
+	"description": "Ingatan Rina soal penampilan pria yang ditemuinya, setelah ia berhenti berbohong.",
+	"log": "\"Saya baru sadar sekarang: dasi yang dia pakai waktu itu warnanya kuning menyala. Aneh, karena setahu saya Pak Budi selalu pakai dasi merah ke kantor — nggak pernah sekali pun saya lihat dia pakai kuning. Waktu itu saya nggak kepikiran, tapi sekarang rasanya janggal sekali.\""
+  },
+  {
+	"id": "selfie_photo",
+	"name": "Foto Selfie Rina",
+	"description": "Foto selfie yang diam-diam diambil Rina saat bertemu \"Pak Budi\" di ruangannya.",
+	"log": "FOTO SELFIE — timestamp 17.09, sore hari kejadian\n\nRina tersenyum kaku di samping seorang pria berjas. Wajah pria itu memang sangat mirip Pak Budi.\n\nDetail yang tertangkap kamera:\n- Pria itu memakai dasi berwarna KUNING cerah.\n- Di rak kayu tepat di belakang mereka, ada satu tempat pajangan yang mencolok kosong — seolah ada sesuatu yang baru saja diambil dari sana.\n- Jam dinding di ruangan menunjukkan pukul 17.09 — masih dalam rentang waktu Rina berada di sana."
+  }
+]

@@ -1,0 +1,209 @@
+[gd_scene format=3 uid="uid://bvvoi5mkcf41i"]
+
+[ext_resource type="Script" uid="uid://cjm2yksqiudnr" path="res://scripts/case_file_ui.gd" id="1_case"]
+[ext_resource type="StyleBoxFlat" path="res://assets/theme/panel_solid.tres" id="2_panelstyle"]
+[ext_resource type="Theme" path="res://assets/theme/ui_theme.tres" id="3_uitheme"]
+
+[node name="CaseFileUI" type="Control" unique_id=1438610802]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_case")
+theme = ExtResource("3_uitheme")
+
+[node name="DimBackground" type="ColorRect" parent="." unique_id=1042674567]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.4)
+
+[node name="Panel" type="Panel" parent="." unique_id=1392946054]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -200.0
+offset_right = 250.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("2_panelstyle")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=1742092836]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer" unique_id=1671147355]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HeaderLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer" unique_id=1551380684]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Berkas Bukti"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel/MarginContainer/VBoxContainer" unique_id=890778707]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="EvidenceListContainer" type="VBoxContainer" parent="Panel/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1510081821]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Carousel" type="VBoxContainer" parent="Panel/MarginContainer/VBoxContainer" unique_id=887857541]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="CarouselRow" type="HBoxContainer" parent="Panel/MarginContainer/VBoxContainer/Carousel" unique_id=12141456]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="PrevButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/Carousel/CarouselRow" unique_id=1081728607]
+custom_minimum_size = Vector2(60, 64)
+layout_mode = 2
+size_flags_vertical = 4
+text = "◀"
+
+[node name="Card" type="PanelContainer" parent="Panel/MarginContainer/VBoxContainer/Carousel/CarouselRow" unique_id=613703377]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CardMargin" type="MarginContainer" parent="Panel/MarginContainer/VBoxContainer/Carousel/CarouselRow/Card" unique_id=664825150]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="CardVBox" type="VBoxContainer" parent="Panel/MarginContainer/VBoxContainer/Carousel/CarouselRow/Card/CardMargin" unique_id=1851874263]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="IconRect" type="TextureRect" parent="Panel/MarginContainer/VBoxContainer/Carousel/CarouselRow/Card/CardMargin/CardVBox" unique_id=793020379]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer/Carousel/CarouselRow/Card/CardMargin/CardVBox" unique_id=1235915920]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Nama Bukti"
+horizontal_alignment = 1
+
+[node name="DescLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer/Carousel/CarouselRow/Card/CardMargin/CardVBox" unique_id=1035103359]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Deskripsi bukti."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="InspectButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/Carousel/CarouselRow/Card/CardMargin/CardVBox"]
+layout_mode = 2
+text = "🔍 Inspect"
+
+[node name="NextButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/Carousel/CarouselRow" unique_id=345694427]
+custom_minimum_size = Vector2(60, 64)
+layout_mode = 2
+size_flags_vertical = 4
+text = "▶"
+
+[node name="PageLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer/Carousel" unique_id=669806961]
+layout_mode = 2
+text = "1/1"
+horizontal_alignment = 1
+
+[node name="PresentButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/Carousel" unique_id=864394895]
+layout_mode = 2
+text = "Tunjukkan Bukti"
+
+[node name="CloseButton" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1994361320]
+layout_mode = 2
+text = "Tutup"
+
+[node name="InspectPanel" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DimBackground" type="ColorRect" parent="InspectPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="Panel" type="Panel" parent="InspectPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -180.0
+offset_right = 220.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("2_panelstyle")
+
+[node name="MarginContainer" type="MarginContainer" parent="InspectPanel/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="InspectPanel/Panel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="InspectPanel/Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Catatan"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="InspectPanel/Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="InspectText" type="RichTextLabel" parent="InspectPanel/Panel/MarginContainer/VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+bbcode_enabled = true
+fit_content = true
+text = "..."
+
+[node name="InspectCloseButton" type="Button" parent="InspectPanel/Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Tutup"

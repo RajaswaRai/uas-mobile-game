@@ -1,0 +1,17 @@
+{
+  "weapon_options": [
+    { "id": "murder_weapon", "name": "Trofi Penghargaan Retak" },
+    { "id": "kitchen_knife", "name": "Pisau Dapur" },
+    { "id": "charger_cable", "name": "Kabel Charger Laptop" },
+    { "id": "flower_vase", "name": "Vas Bunga Kaca" }
+  ],
+  "correct_weapon": "murder_weapon",
+  "motive_options": [
+    { "id": "inheritance_dispute", "name": "Sengketa Saham/Warisan Perusahaan" },
+    { "id": "personal_grudge", "name": "Dendam Pribadi" },
+    { "id": "affair", "name": "Perselingkuhan" },
+    { "id": "revenge", "name": "Balas Dendam Masa Lalu" }
+  ],
+  "correct_motive": "inheritance_dispute",
+  "correct_culprit": "rudi"
+}

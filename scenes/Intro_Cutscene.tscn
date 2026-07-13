@@ -1,0 +1,85 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/intro_cutscene.gd" id="1_intro"]
+[ext_resource type="FontFile" uid="uid://c53kogtyjwsss" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_bold"]
+[ext_resource type="FontFile" uid="uid://dbjl1e6kdxpl6" path="res://assets/fonts/PixelOperator8.ttf" id="3_regular"]
+[ext_resource type="Theme" path="res://assets/theme/ui_theme.tres" id="4_uitheme"]
+[ext_resource type="Texture2D" path="res://assets/suspects/Budi.png" id="5_budi"]
+
+[node name="IntroCutscene" type="CanvasLayer"]
+script = ExtResource("1_intro")
+
+[node name="Control" type="Control" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("4_uitheme")
+
+[node name="Background" type="ColorRect" parent="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.02, 0.03, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/CenterContainer"]
+layout_mode = 2
+custom_minimum_size = Vector2(520, 0)
+theme_override_constants/separation = 16
+
+[node name="BudiPortrait" type="TextureRect" parent="Control/CenterContainer/VBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(0, 180)
+layout_mode = 2
+texture = ExtResource("5_budi")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CaptionLabel" type="Label" parent="Control/CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_bold")
+theme_override_font_sizes/font_size = 16
+modulate = Color(0.85, 0.85, 0.9, 1)
+text = "Korban — Pak Budi"
+horizontal_alignment = 1
+
+[node name="TextLabel" type="RichTextLabel" parent="Control/CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(520, 140)
+layout_mode = 2
+theme_override_fonts/normal_font = ExtResource("3_regular")
+theme_override_font_sizes/normal_font_size = 22
+bbcode_enabled = true
+fit_content = true
+text = "..."
+horizontal_alignment = 1
+
+[node name="ButtonRow" type="HBoxContainer" parent="Control/CenterContainer/VBoxContainer"]
+layout_mode = 2
+alignment = 2
+
+[node name="NextButton" type="Button" parent="Control/CenterContainer/VBoxContainer/ButtonRow"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_bold")
+text = "Lanjut ▶"
+
+[node name="SkipButton" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -96.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 48.0
+grow_horizontal = 0
+text = "Lewati"

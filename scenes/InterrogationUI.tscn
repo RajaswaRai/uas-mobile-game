@@ -1,0 +1,171 @@
+[gd_scene format=3 uid="uid://b1kn1psgmwnga"]
+
+[ext_resource type="Script" uid="uid://d03hrpkvl0lu8" path="res://scripts/interrogation_manager.gd" id="1_interro"]
+[ext_resource type="FontFile" uid="uid://c53kogtyjwsss" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_bold"]
+[ext_resource type="FontFile" uid="uid://dbjl1e6kdxpl6" path="res://assets/fonts/PixelOperator8.ttf" id="3_regular"]
+[ext_resource type="PackedScene" path="res://scenes/CaseFileUI.tscn" id="4_casefile"]
+[ext_resource type="StyleBoxFlat" path="res://assets/theme/panel_solid.tres" id="5_panelstyle"]
+[ext_resource type="Theme" path="res://assets/theme/ui_theme.tres" id="6_uitheme"]
+
+[node name="InterrogationUI" type="Control" unique_id=992788666]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_interro")
+theme = ExtResource("6_uitheme")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1249039237]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -288.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = ExtResource("5_panelstyle")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=1699062255]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer" unique_id=1397392424]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TopRow" type="HBoxContainer" parent="Panel/MarginContainer/VBoxContainer" unique_id=996282915]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="NameLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer/TopRow" unique_id=1061997798]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_bold")
+text = "???"
+
+[node name="BackButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/TopRow" unique_id=1990991148]
+layout_mode = 2
+text = "↩ Kembali"
+
+[node name="ProgressLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer" unique_id=441839610]
+visible = false
+modulate = Color(0.8, 0.8, 0.8, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Tahap 1/4"
+
+[node name="StatementRow" type="HBoxContainer" parent="Panel/MarginContainer/VBoxContainer" unique_id=2110381293]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="PrevButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/StatementRow" unique_id=2110381294]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_vertical = 4
+text = "◀"
+
+[node name="StatementLabel" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer/StatementRow" unique_id=2110381295]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_fonts/normal_font = ExtResource("3_regular")
+theme_override_fonts/bold_font = ExtResource("2_bold")
+bbcode_enabled = true
+fit_content = true
+text = "..."
+horizontal_alignment = 1
+
+[node name="NextButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/StatementRow" unique_id=2110381296]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_vertical = 4
+text = "▶"
+
+[node name="FeedbackLabel" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer" unique_id=1303551651]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_fonts/normal_font = ExtResource("3_regular")
+bbcode_enabled = true
+fit_content = true
+
+[node name="StrikesLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer" unique_id=912539270]
+layout_mode = 2
+text = "Kesalahan: 0/3"
+
+[node name="ActionRow" type="HBoxContainer" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="PressButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/ActionRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "👊 Tekan"
+
+[node name="PresentButton" type="Button" parent="Panel/MarginContainer/VBoxContainer/ActionRow" unique_id=2078476666]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "🔍 Tunjukkan Bukti"
+
+[node name="ContinueButton" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=2078476665]
+visible = false
+layout_mode = 2
+text = "Lanjut"
+
+[node name="GameOverPanel" type="Control" parent="." unique_id=724186352]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DimBackground" type="ColorRect" parent="GameOverPanel" unique_id=134404781]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Label" type="Label" parent="GameOverPanel" unique_id=286966895]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -60.0
+offset_right = 160.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 22
+text = "Interogasi Gagal"
+horizontal_alignment = 1
+
+[node name="RetryButton" type="Button" parent="GameOverPanel" unique_id=1684419724]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = 8.0
+offset_right = 160.0
+offset_bottom = 64.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Kembali ke Daftar Tersangka"
+
+[node name="CaseFileUI" parent="." unique_id=331806379 instance=ExtResource("4_casefile")]
+layout_mode = 1

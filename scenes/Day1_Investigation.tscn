@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://dbaoedqpul1ah"]
+
+[ext_resource type="Script" uid="uid://di4d7tked2pcg" path="res://scripts/day1_investigation.gd" id="1_day1"]
+[ext_resource type="PackedScene" uid="uid://bkbmi1ihewnnq" path="res://scenes/office.tscn" id="2_drcie"]
+[ext_resource type="PackedScene" uid="uid://cxkmlgyupt0v0" path="res://scenes/Player.tscn" id="3_player"]
+[ext_resource type="PackedScene" uid="uid://dyivugjqugcra" path="res://scenes/EvidenceItem.tscn" id="4_evidence"]
+[ext_resource type="Texture2D" uid="uid://bvgpkuantyomy" path="res://assets/kofi.png" id="4_hx4yj"]
+[ext_resource type="PackedScene" uid="uid://bvvoi5mkcf41i" path="res://scenes/CaseFileUI.tscn" id="5_casefile"]
+[ext_resource type="PackedScene" uid="uid://cjrphtitkpqx1" path="res://scenes/InteractTooltip.tscn" id="5_fy0m1"]
+[ext_resource type="PackedScene" uid="uid://cfkyowmgmn510" path="res://scenes/exit.tscn" id="5_j443l"]
+[ext_resource type="PackedScene" uid="uid://ojbhmlsyujy7" path="res://scenes/TouchControls.tscn" id="6_touch"]
+[ext_resource type="PackedScene" uid="uid://oyhx8l176xgv" path="res://scenes/Toni.tscn" id="9_3bcbd"]
+[ext_resource type="Script" uid="uid://dyppis5i8ep1u" path="res://scripts/cctv_camera.gd" id="10_cctvcam"]
+[ext_resource type="Theme" uid="uid://7k3j7vhd8bs2" path="res://assets/theme/ui_theme.tres" id="11_uitheme"]
+[ext_resource type="Texture2D" uid="uid://bs2kem8m184eg" path="res://assets/body.png" id="12_body"]
+[ext_resource type="Texture2D" uid="uid://07n137lrnei8" path="res://assets/blood.png" id="13_blood"]
+
+[node name="Day1Investigation" type="Node2D" unique_id=1349134102]
+script = ExtResource("1_day1")
+
+[node name="Map" parent="." unique_id=1056489197 instance=ExtResource("2_drcie")]
+position = Vector2(-136, -97)
+
+[node name="Sprite2D" type="Sprite2D" parent="Map" unique_id=544698739]
+position = Vector2(136, 62)
+scale = Vector2(0.49999893, 0.49999893)
+texture = ExtResource("4_hx4yj")
+
+[node name="Exit" parent="Map" unique_id=310298078 instance=ExtResource("5_j443l")]
+position = Vector2(-115, 398)
+
+[node name="AccessCard" parent="." unique_id=1736759752 instance=ExtResource("4_evidence")]
+position = Vector2(32, 205)
+evidence_id = "access_card"
+
+[node name="InteractTooltip" parent="AccessCard" unique_id=635647768 instance=ExtResource("5_fy0m1")]
+
+[node name="CoffeeCups" parent="." unique_id=1176646302 instance=ExtResource("4_evidence")]
+position = Vector2(16, -38)
+evidence_id = "coffee_cups"
+
+[node name="InteractTooltip" parent="CoffeeCups" unique_id=629588115 instance=ExtResource("5_fy0m1")]
+position = Vector2(-16, -3)
+
+[node name="CctvLobby" parent="." unique_id=1856876034 instance=ExtResource("4_evidence")]
+position = Vector2(-96, -4)
+script = ExtResource("10_cctvcam")
+
+[node name="InteractTooltip" parent="CctvLobby" unique_id=1902894252 instance=ExtResource("5_fy0m1")]
+position = Vector2(0, -7)
+
+[node name="NoteMessage" parent="." unique_id=878494661 instance=ExtResource("4_evidence")]
+position = Vector2(112, -8)
+evidence_id = "note_message"
+
+[node name="InteractTooltip" parent="NoteMessage" unique_id=985900254 instance=ExtResource("5_fy0m1")]
+position = Vector2(-1, -10)
+
+[node name="BloodSprite" type="Sprite2D" parent="." unique_id=-2092982525]
+position = Vector2(82, 8)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("13_blood")
+
+[node name="BloodStain" parent="BloodSprite" unique_id=-2092982524 instance=ExtResource("4_evidence")]
+position = Vector2(-2.6666667, -17.333334)
+scale = Vector2(1.3333334, 1.3333334)
+evidence_id = "blood_stain"
+
+[node name="InteractTooltip" parent="BloodSprite/BloodStain" unique_id=-2092982523 instance=ExtResource("5_fy0m1")]
+
+[node name="BodySprite" type="Sprite2D" parent="." unique_id=-2092982522]
+position = Vector2(119, -43)
+texture = ExtResource("12_body")
+
+[node name="BodyLocation" parent="." unique_id=-2092982521 instance=ExtResource("4_evidence")]
+position = Vector2(124, -67)
+evidence_id = "body_location"
+
+[node name="InteractTooltip" parent="BodyLocation" unique_id=-2092982520 instance=ExtResource("5_fy0m1")]
+
+[node name="Player" parent="." unique_id=87458273 instance=ExtResource("3_player")]
+position = Vector2(-108, 52)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1452607448]
+zoom = Vector2(4, 4)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1951983419]
+
+[node name="CaseFileButton" type="Button" parent="CanvasLayer" unique_id=814549362]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 184.0
+offset_bottom = 68.0
+theme = ExtResource("11_uitheme")
+text = "📁 Berkas Bukti"
+
+[node name="CaseFileUI" parent="CanvasLayer" unique_id=1768948462 instance=ExtResource("5_casefile")]
+
+[node name="NextDayButton" type="Button" parent="CanvasLayer" unique_id=1876671596]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 16.0
+offset_right = 150.0
+offset_bottom = 72.0
+grow_horizontal = 2
+theme = ExtResource("11_uitheme")
+theme_override_font_sizes/font_size = 16
+text = "Lanjut ke Hari Berikutnya ▶"
+
+[node name="TouchControls" parent="." unique_id=900965939 instance=ExtResource("6_touch")]
+
+[node name="Toni" parent="." unique_id=131796727 instance=ExtResource("9_3bcbd")]
+position = Vector2(-316, 67)

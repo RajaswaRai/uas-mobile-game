@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://sui562abwlxf"]
+
+[ext_resource type="Script" uid="uid://cyikqfqijksxb" path="res://scripts/day2_interrogation.gd" id="1_day2"]
+[ext_resource type="Texture2D" uid="uid://bxikt3xwq1kda" path="res://assets/background/interrogationroom.jpg" id="2_5srv8"]
+[ext_resource type="PackedScene" uid="uid://bcbkb3kyxyvvc" path="res://scenes/SuspectSelectUI.tscn" id="2_suspect"]
+[ext_resource type="PackedScene" uid="uid://b1kn1psgmwnga" path="res://scenes/InterrogationUI.tscn" id="3_interro"]
+[ext_resource type="Texture2D" uid="uid://cm1k1tny6q4c2" path="res://assets/background/clock.JPG" id="5_3e50u"]
+[ext_resource type="Texture2D" uid="uid://cqftftrxjnka6" path="res://assets/background/police.JPG" id="6_ij165"]
+[ext_resource type="Texture2D" uid="uid://8t8ek5rlefv8" path="res://assets/suspects/toni.png" id="7_3e50u"]
+
+[node name="Day2Interrogation" type="CanvasLayer" unique_id=1770864274]
+script = ExtResource("1_day2")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=28700257]
+position = Vector2(572, 297)
+scale = Vector2(0.76591295, 0.76591283)
+texture = ExtResource("2_5srv8")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=817124880]
+position = Vector2(1014.00006, 134)
+scale = Vector2(0.40656567, 0.4065656)
+texture = ExtResource("5_3e50u")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=698890759]
+position = Vector2(200.00003, 330)
+texture = ExtResource("6_ij165")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1006992606]
+position = Vector2(556, 216)
+scale = Vector2(8.058593, 8.058593)
+texture = ExtResource("7_3e50u")
+
+[node name="SuspectSelectUI" parent="." unique_id=2080729989 instance=ExtResource("2_suspect")]
+
+[node name="InterrogationUI" parent="." unique_id=1085834485 instance=ExtResource("3_interro")]

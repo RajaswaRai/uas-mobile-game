@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://brtpa2y2x3qoa"]
+
+[ext_resource type="PackedScene" uid="uid://ujfhyvuishly" path="res://scenes/NPCBase.tscn" id="1_uknnu"]
+[ext_resource type="Script" uid="uid://7ch53jjb7ja4" path="res://scripts/npc/knight_interact.gd" id="2_dyppb"]
+[ext_resource type="Script" uid="uid://dv68gfkaf2idj" path="res://scripts/npc_stats.gd" id="3_85qu8"]
+[ext_resource type="Texture2D" uid="uid://ccth6js0xn7cl" path="res://assets/Modern tiles_Free/Characters_free/Alex_idle_anim_16x16.png" id="3_txtjs"]
+[ext_resource type="PackedScene" uid="uid://cjrphtitkpqx1" path="res://scenes/InteractTooltip.tscn" id="5_0op2w"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0op2w"]
+atlas = ExtResource("3_txtjs")
+region = Rect2(288, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3jusn"]
+atlas = ExtResource("3_txtjs")
+region = Rect2(304, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vhe0p"]
+atlas = ExtResource("3_txtjs")
+region = Rect2(320, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dtbtn"]
+atlas = ExtResource("3_txtjs")
+region = Rect2(336, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hc3k8"]
+atlas = ExtResource("3_txtjs")
+region = Rect2(352, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2267"]
+atlas = ExtResource("3_txtjs")
+region = Rect2(368, 0, 16, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_txtjs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0op2w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3jusn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vhe0p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dtbtn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hc3k8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g2267")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Resource" id="Resource_dyppb"]
+script = ExtResource("3_85qu8")
+sprite_frames = SubResource("SpriteFrames_txtjs")
+quest_ids = Array[String](["quest_001"])
+dialogues = Array[String](["res://Dialogues/test1.json", "res://Dialogues/knight.json"])
+metadata/_custom_type_script = "uid://dv68gfkaf2idj"
+
+[node name="KnightNPC" unique_id=131796727 instance=ExtResource("1_uknnu")]
+script = ExtResource("2_dyppb")
+npc_data = SubResource("Resource_dyppb")
+
+[node name="InteractTooltip" parent="." index="3" unique_id=635647768 instance=ExtResource("5_0op2w")]

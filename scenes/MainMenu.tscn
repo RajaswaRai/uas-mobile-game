@@ -1,0 +1,249 @@
+[gd_scene format=3 uid="uid://c5sk0nya5ycjw"]
+
+[ext_resource type="Script" uid="uid://b3tov1kxhmwp0" path="res://scripts/main_menu.gd" id="1_menu"]
+[ext_resource type="FontFile" uid="uid://c53kogtyjwsss" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_bold"]
+[ext_resource type="FontFile" uid="uid://dbjl1e6kdxpl6" path="res://assets/fonts/PixelOperator8.ttf" id="3_regular"]
+[ext_resource type="Theme" uid="uid://7k3j7vhd8bs2" path="res://assets/theme/ui_theme.tres" id="4_uitheme"]
+
+[node name="MainMenu" type="CanvasLayer" unique_id=331153609]
+script = ExtResource("1_menu")
+
+[node name="Control" type="Control" parent="." unique_id=722426750]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("4_uitheme")
+
+[node name="Background" type="ColorRect" parent="Control" unique_id=929454301]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.09, 0.1, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="Control" unique_id=616521820]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/CenterContainer" unique_id=1464302590]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="TitleLabel" type="Label" parent="Control/CenterContainer/VBoxContainer" unique_id=795928402]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_bold")
+theme_override_font_sizes/font_size = 28
+text = "THE OFFICE CASE"
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="Control/CenterContainer/VBoxContainer" unique_id=679609772]
+modulate = Color(0.8, 0.8, 0.8, 1)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_regular")
+theme_override_font_sizes/font_size = 14
+text = "Sebuah Kasus Investigasi Kantor"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="Control/CenterContainer/VBoxContainer" unique_id=284746610]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="Control/CenterContainer/VBoxContainer" unique_id=2139573182]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "▶ Main"
+
+[node name="HowToPlayButton" type="Button" parent="Control/CenterContainer/VBoxContainer" unique_id=1884122533]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "❓ Cara Bermain"
+
+[node name="CreditsButton" type="Button" parent="Control/CenterContainer/VBoxContainer" unique_id=444554030]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Credit"
+
+[node name="CreditsPanel" type="Control" parent="Control" unique_id=1175111639]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DimBackground" type="ColorRect" parent="Control/CreditsPanel" unique_id=773312671]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.7)
+
+[node name="Panel" type="Panel" parent="Control/CreditsPanel" unique_id=1497569343]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -160.0
+offset_right = 220.0
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/CreditsPanel/Panel" unique_id=1958944798]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/CreditsPanel/Panel/MarginContainer" unique_id=1740704399]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="CreditsTitleLabel" type="Label" parent="Control/CreditsPanel/Panel/MarginContainer/VBoxContainer" unique_id=423393048]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_bold")
+theme_override_font_sizes/font_size = 20
+text = "Credit"
+horizontal_alignment = 1
+
+[node name="CreditsBodyLabel" type="RichTextLabel" parent="Control/CreditsPanel/Panel/MarginContainer/VBoxContainer" unique_id=1784110716]
+custom_minimum_size = Vector2(0, 180)
+layout_mode = 2
+theme_override_fonts/normal_font = ExtResource("3_regular")
+bbcode_enabled = true
+text = "[b]The Office Case[/b]
+Dibuat oleh: Rajaswa
+
+Dibuat dengan Godot Engine 4.7
+
+Font: PixelOperator (Justin Windle)
+
+Musik & SFX:
+
+<> Ace attorney - 
+Questioning
+
+<> Ace Attorney - 
+Courtroom Lobbys
+
+Pixel Assets:
+
+<> Modern Office Revamped  
+By LimeZu"
+fit_content = true
+
+[node name="BackButton" type="Button" parent="Control/CreditsPanel/Panel/MarginContainer/VBoxContainer" unique_id=820460768]
+layout_mode = 2
+text = "Kembali"
+
+[node name="HowToPlayPanel" type="Control" parent="Control" unique_id=284107594]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DimBackground" type="ColorRect" parent="Control/HowToPlayPanel" unique_id=454614002]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.7)
+
+[node name="Panel" type="Panel" parent="Control/HowToPlayPanel" unique_id=1465014563]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = -220.0
+offset_right = 280.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/HowToPlayPanel/Panel" unique_id=206792645]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/HowToPlayPanel/Panel/MarginContainer" unique_id=1154866115]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="Control/HowToPlayPanel/Panel/MarginContainer/VBoxContainer" unique_id=1303522085]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_bold")
+theme_override_font_sizes/font_size = 20
+text = "Cara Bermain"
+horizontal_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Control/HowToPlayPanel/Panel/MarginContainer/VBoxContainer" unique_id=2052907719]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BodyLabel" type="RichTextLabel" parent="Control/HowToPlayPanel/Panel/MarginContainer/VBoxContainer/ScrollContainer" unique_id=2060649864]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/normal_font = ExtResource("3_regular")
+theme_override_fonts/bold_font = ExtResource("2_bold")
+theme_override_font_sizes/normal_font_size = 15
+bbcode_enabled = true
+text = "[b]HARI 1 — Investigasi TKP[/b]
+- Gerak pakai tombol arah (D-pad) di kiri bawah.
+
+- Dekati objek/orang lalu tekan [b]E[/b] (tombol 🔍 di kanan bawah) untuk berinteraksi.
+
+- Ambil bukti yang kamu temukan, lalu buka [b]📁 Berkas Bukti[/b] dan tekan [b]Inspect[/b] untuk membaca detailnya. Perhatikan keganjilan!
+
+- Beberapa bukti butuh bantuan NPC. Ngobrol dengan mereka.
+
+- Kalau semua bukti utama terkumpul, tombol [b]Lanjut ke Hari Berikutnya[/b] muncul.
+
+[b]HARI 2 — Interogasi[/b]
+- Pilih tersangka yang mau diinterogasi.
+
+- [b]👊 Tekan[/b]: desak pernyataan tersangka untuk menggali info/bukti baru (selalu aman).
+
+- [b]🔍 Tunjukkan Bukti[/b]: hadapkan bukti pada pernyataan yang bohong untuk membongkar kontradiksi.
+
+- Pakai ◀ ▶ untuk berpindah antar pernyataan.
+
+- Salah menunjukkan bukti = kena [b]Kesalahan[/b]. Tiga kali salah, gagal.
+
+[b]KESIMPULAN[/b]
+- Setelah semua kontradiksi pelaku terbongkar, susun kesimpulan: pelaku, senjata, dan motif.
+
+[b]Tips:[/b] jangan asal kabur dari TKP — kasus tak akan terpecahkan!"
+fit_content = true
+
+[node name="BackButton" type="Button" parent="Control/HowToPlayPanel/Panel/MarginContainer/VBoxContainer" unique_id=1102803545]
+layout_mode = 2
+text = "Kembali"

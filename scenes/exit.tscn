@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cfkyowmgmn510"]
+
+[ext_resource type="Script" uid="uid://da6pk3c5jba55" path="res://scripts/exit_zone.gd" id="1_exitzone"]
+[ext_resource type="PackedScene" uid="uid://cjrphtitkpqx1" path="res://scenes/InteractTooltip.tscn" id="2_tooltip"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d5ic1"]
+size = Vector2(155, 58)
+
+[node name="Node2D" type="Node2D" unique_id=310298078]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1569290046]
+script = ExtResource("1_exitzone")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=643471860]
+position = Vector2(67.5, 19)
+shape = SubResource("RectangleShape2D_d5ic1")
+
+[node name="InteractTooltip" parent="Area2D" unique_id=210049680 instance=ExtResource("2_tooltip")]
+position = Vector2(67, -20)

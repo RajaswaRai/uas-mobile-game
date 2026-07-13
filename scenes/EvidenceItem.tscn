@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dyivugjqugcra"]
+
+[ext_resource type="Script" uid="uid://c8karxsrifj13" path="res://scripts/evidence_item.gd" id="1_item"]
+[ext_resource type="Texture2D" uid="uid://2b1x57nl64rq" path="res://assets/dialogue/idk.png" id="3_icon"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_item1"]
+size = Vector2(16, 41)
+
+[node name="EvidenceItem" type="Area2D" unique_id=1166023709]
+script = ExtResource("1_item")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1680779505]
+position = Vector2(0, 12.5)
+shape = SubResource("RectangleShape2D_item1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=368391779]
+visible = false
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_icon")

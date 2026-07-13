@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://cok2o7ndyx16n"]
+
+[ext_resource type="Script" uid="uid://hjl8ooof4q3e" path="res://scripts/dialogue_manager.gd" id="1_m70fm"]
+[ext_resource type="FontFile" uid="uid://c53kogtyjwsss" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_xi3yh"]
+[ext_resource type="FontFile" uid="uid://dbjl1e6kdxpl6" path="res://assets/fonts/PixelOperator8.ttf" id="3_ebjfy"]
+[ext_resource type="StyleBoxFlat" path="res://assets/theme/panel_solid.tres" id="4_panelstyle"]
+[ext_resource type="Theme" path="res://assets/theme/ui_theme.tres" id="5_uitheme"]
+
+[node name="DialogueManager" type="CanvasLayer" unique_id=1558156638]
+script = ExtResource("1_m70fm")
+
+[node name="Control" type="Control" parent="." unique_id=980785650]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("5_uitheme")
+
+[node name="PanelContainer" type="PanelContainer" parent="Control" unique_id=228657637]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -184.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = ExtResource("4_panelstyle")
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/PanelContainer" unique_id=1928138021]
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/PanelContainer/MarginContainer" unique_id=1768310247]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=601483660]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_xi3yh")
+text = "Name"
+
+[node name="TextLabel" type="RichTextLabel" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=1517305234]
+layout_mode = 2
+theme_override_fonts/normal_font = ExtResource("3_ebjfy")
+theme_override_fonts/bold_font = ExtResource("2_xi3yh")
+text = "Chatting..."
+fit_content = true
+visible_characters_behavior = 3
+
+[node name="NextButton" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_fonts/font = ExtResource("3_ebjfy")
+text = "▶ Ketuk untuk lanjut"
+
+[node name="ChoiceRow" type="HBoxContainer" parent="Control/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="YesButton" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer/ChoiceRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("3_ebjfy")
+text = "Ya"
+
+[node name="NoButton" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer/ChoiceRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("3_ebjfy")
+text = "Tidak"
